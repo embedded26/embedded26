@@ -54,13 +54,6 @@
 | [Water Quality Analyser (RTOS)](https://github.com/embedded26/Water-Quality-Analyser-using-Real-Time-Operating-System) | ESP32 · FreeRTOS | Low-cost IoT water quality monitor with cloud logging |
 | [uboot-imx](https://github.com/embedded26/uboot-imx) | U-Boot · i.MX | Bootloader work for NXP i.MX platforms |
 
-### GitHub stats
-
-<p align="left">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=embedded26&show_icons=true&hide_border=true&theme=github_dark" alt="GitHub stats">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=embedded26&layout=compact&hide_border=true&theme=github_dark" alt="Top languages">
-</p>
-
 ---
 
 <p align="center">Open to Embedded Firmware, FPGA and Embedded Linux roles · Feel free to reach out</p>
