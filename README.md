@@ -57,12 +57,6 @@ These repositories contain working source code, automated tests and CI. They are
 | [Vibration Condition Monitoring](https://github.com/embedded26/vibration-condition-monitoring) | Python · signal processing | Extracts vibration features, grades severity and flags common machine faults |
 | [OEE Monitor](https://github.com/embedded26/oee-monitor) | Python · FastAPI | Calculates availability, performance, quality and downtime causes from machine events |
 
-### Student project
-
-| Project | Stack | Summary |
-|---|---|---|
-| [Water Quality Analyser (RTOS)](https://github.com/embedded26/Water-Quality-Analyser-using-Real-Time-Operating-System) | ESP32 · FreeRTOS | pH and TDS monitor with an OLED display and ThingSpeak upload |
-
 ### Design outlines
 
 These repositories describe an intended design. Their source code is not published yet.
