@@ -46,13 +46,32 @@
 
 ### Featured projects
 
+These repositories contain working source code, automated tests and CI. They are developed against simulators and synthetic data, and have not been deployed in production.
+
 | Project | Stack | Summary |
 |---|---|---|
-| [Intelligent Chip Fault Detection](https://github.com/embedded26/Intelligent-Chip-Fault-Detection-STM32H7) | YOLOv11 · STM32H747I-DISCO | Real-time visual detection of chip defects on a microcontroller |
-| [Smart BMS: SOC/SOH Estimation](https://github.com/embedded26/Smart-BMS-SOC-SOH-Estimation) | ML · Embedded C · Python | Battery management for power tools with ML-based state estimation |
-| [FPGA Water Quality Analyzer](https://github.com/embedded26/FPGA-Water-Quality-Analyzer-DE2-115) | Verilog · DE2-115 | Real-time pH, turbidity and temperature measurement in hardware |
-| [Water Quality Analyser (RTOS)](https://github.com/embedded26/Water-Quality-Analyser-using-Real-Time-Operating-System) | ESP32 · FreeRTOS | Low-cost IoT water quality monitor with cloud logging |
-| [uboot-imx](https://github.com/embedded26/uboot-imx) | U-Boot · i.MX | Bootloader work for NXP i.MX platforms |
+| [Secure OTA Firmware Server](https://github.com/embedded26/secure-ota-firmware-server) | Python · FastAPI · PostgreSQL | Ed25519-signed firmware manifests, staged rollouts and automatic halt on failures |
+| [Industrial Telemetry Gateway](https://github.com/embedded26/industrial-telemetry-gateway) | Python · Modbus TCP · MQTT | Reads Modbus devices, stores values, raises limit alarms and publishes over MQTT and REST |
+| [CAN Bus Log Analyzer](https://github.com/embedded26/can-log-analyzer) | Python · DBC · candump | Decodes CAN logs with a DBC file, measures bus load and reports common faults |
+| [Modbus RTU Slave Library](https://github.com/embedded26/modbus-rtu-slave-lib) | C99 · CMake | Portable Modbus RTU slave with no dynamic memory and host-run unit tests |
+| [Vibration Condition Monitoring](https://github.com/embedded26/vibration-condition-monitoring) | Python · signal processing | Extracts vibration features, grades severity and flags common machine faults |
+| [OEE Monitor](https://github.com/embedded26/oee-monitor) | Python · FastAPI | Calculates availability, performance, quality and downtime causes from machine events |
+
+### Student project
+
+| Project | Stack | Summary |
+|---|---|---|
+| [Water Quality Analyser (RTOS)](https://github.com/embedded26/Water-Quality-Analyser-using-Real-Time-Operating-System) | ESP32 · FreeRTOS | pH and TDS monitor with an OLED display and ThingSpeak upload |
+
+### Design outlines
+
+These repositories describe an intended design. Their source code is not published yet.
+
+| Project | Planned stack |
+|---|---|
+| [Intelligent Chip Fault Detection](https://github.com/embedded26/Intelligent-Chip-Fault-Detection-STM32H7) | YOLOv11 · STM32H747I-DISCO |
+| [Smart BMS: SOC/SOH Estimation](https://github.com/embedded26/Smart-BMS-SOC-SOH-Estimation) | ML · Embedded C · Python |
+| [FPGA Water Quality Analyzer](https://github.com/embedded26/FPGA-Water-Quality-Analyzer-DE2-115) | Verilog · DE2-115 |
 
 ---
 
