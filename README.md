@@ -27,6 +27,19 @@
 | **Hardware** | Board bring-up, PCIe, power-rail verification, schematic review |
 | **Validation** | Hardware-in-the-Loop (HIL) automation in Python and Bash, factory acceptance testing |
 
+### Featured projects
+
+| Project | What it does | Stack | Tests |
+|---|---|---|---|
+| [**Modbus RTU Slave Library**](https://github.com/embedded26/modbus-rtu-slave-lib) | Portable C99 slave for microcontrollers, with no dynamic memory | C99 · CMake | [![CI](https://github.com/embedded26/modbus-rtu-slave-lib/actions/workflows/ci.yml/badge.svg)](https://github.com/embedded26/modbus-rtu-slave-lib/actions/workflows/ci.yml) |
+| [**Secure OTA Firmware Server**](https://github.com/embedded26/secure-ota-firmware-server) | Ed25519-signed firmware updates, staged rollouts and automatic halt on failures | Python · FastAPI · PostgreSQL | [![CI](https://github.com/embedded26/secure-ota-firmware-server/actions/workflows/ci.yml/badge.svg)](https://github.com/embedded26/secure-ota-firmware-server/actions/workflows/ci.yml) |
+| [**CAN Bus Log Analyzer**](https://github.com/embedded26/can-log-analyzer) | Decodes CAN logs with a DBC file, measures bus load and reports common faults | Python · DBC · candump | [![CI](https://github.com/embedded26/can-log-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/embedded26/can-log-analyzer/actions/workflows/ci.yml) |
+| [**Industrial Telemetry Gateway**](https://github.com/embedded26/industrial-telemetry-gateway) | Reads Modbus devices, raises limit alarms and publishes over MQTT and REST | Python · Modbus TCP · MQTT | [![CI](https://github.com/embedded26/industrial-telemetry-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/embedded26/industrial-telemetry-gateway/actions/workflows/ci.yml) |
+| [**Vibration Condition Monitoring**](https://github.com/embedded26/vibration-condition-monitoring) | Extracts vibration features, grades severity and flags common machine faults | Python · signal processing | [![CI](https://github.com/embedded26/vibration-condition-monitoring/actions/workflows/ci.yml/badge.svg)](https://github.com/embedded26/vibration-condition-monitoring/actions/workflows/ci.yml) |
+| [**OEE Monitor**](https://github.com/embedded26/oee-monitor) | Calculates availability, performance, quality and downtime causes from machine events | Python · FastAPI | [![CI](https://github.com/embedded26/oee-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/embedded26/oee-monitor/actions/workflows/ci.yml) |
+
+Each one has a tagged release, automated tests and setup instructions. They run against simulators and synthetic data, and have not been deployed in production.
+
 ### Tech stack
 
 ![C](https://img.shields.io/badge/Embedded%20C-00599C?style=flat&logo=c&logoColor=white)
@@ -43,29 +56,6 @@
 ![Yocto](https://img.shields.io/badge/Yocto%20Project-1E90FF?style=flat)
 ![Linux](https://img.shields.io/badge/Embedded%20Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
-### Featured projects
-
-These repositories contain working source code, automated tests and CI. They are developed against simulators and synthetic data, and have not been deployed in production.
-
-| Project | Stack | Summary |
-|---|---|---|
-| [Secure OTA Firmware Server](https://github.com/embedded26/secure-ota-firmware-server) | Python · FastAPI · PostgreSQL | Ed25519-signed firmware manifests, staged rollouts and automatic halt on failures |
-| [Industrial Telemetry Gateway](https://github.com/embedded26/industrial-telemetry-gateway) | Python · Modbus TCP · MQTT | Reads Modbus devices, stores values, raises limit alarms and publishes over MQTT and REST |
-| [CAN Bus Log Analyzer](https://github.com/embedded26/can-log-analyzer) | Python · DBC · candump | Decodes CAN logs with a DBC file, measures bus load and reports common faults |
-| [Modbus RTU Slave Library](https://github.com/embedded26/modbus-rtu-slave-lib) | C99 · CMake | Portable Modbus RTU slave with no dynamic memory and host-run unit tests |
-| [Vibration Condition Monitoring](https://github.com/embedded26/vibration-condition-monitoring) | Python · signal processing | Extracts vibration features, grades severity and flags common machine faults |
-| [OEE Monitor](https://github.com/embedded26/oee-monitor) | Python · FastAPI | Calculates availability, performance, quality and downtime causes from machine events |
-
-### Design outlines
-
-These repositories describe an intended design. Their source code is not published yet.
-
-| Project | Planned stack |
-|---|---|
-| [Intelligent Chip Fault Detection](https://github.com/embedded26/Intelligent-Chip-Fault-Detection-STM32H7) | YOLOv11 · STM32H747I-DISCO |
-| [Smart BMS: SOC/SOH Estimation](https://github.com/embedded26/Smart-BMS-SOC-SOH-Estimation) | ML · Embedded C · Python |
-| [FPGA Water Quality Analyzer](https://github.com/embedded26/FPGA-Water-Quality-Analyzer-DE2-115) | Verilog · DE2-115 |
 
 ---
 
