@@ -40,7 +40,7 @@
 | [**Vibration Condition Monitoring**](https://github.com/embedded26/vibration-condition-monitoring) | Extracts vibration features, grades severity and flags common machine faults | Python · signal processing | [![CI](https://github.com/embedded26/vibration-condition-monitoring/actions/workflows/ci.yml/badge.svg)](https://github.com/embedded26/vibration-condition-monitoring/actions/workflows/ci.yml) |
 | [**OEE Monitor**](https://github.com/embedded26/oee-monitor) | Calculates equipment effectiveness from machine events and traces losses to a likely cause | Python · FastAPI | [![CI](https://github.com/embedded26/oee-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/embedded26/oee-monitor/actions/workflows/ci.yml) |
 
-Each one has automated tests and setup instructions. They were tested with simulators and recorded or synthetic data. The battery and FPGA projects have not run on real hardware yet, and none is deployed in production.
+Each one has automated tests and setup instructions. They were tested with simulators and recorded or synthetic data. The battery, Modbus and FPGA projects have not run on real hardware yet, and none is deployed in production.
 
 ### Tech stack
 
