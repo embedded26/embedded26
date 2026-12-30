@@ -55,6 +55,7 @@ Each one has automated tests and setup instructions. They were tested with simul
 ![VHDL](https://img.shields.io/badge/VHDL-555555?style=flat)
 ![Vivado](https://img.shields.io/badge/Xilinx%20Vivado-E01F27?style=flat)
 ![Quartus](https://img.shields.io/badge/Intel%20Quartus-0071C5?style=flat&logo=intel&logoColor=white)
+![Libero](https://img.shields.io/badge/Microchip%20Libero%20SoC-C8102E?style=flat)
 ![Yocto](https://img.shields.io/badge/Yocto%20Project-1E90FF?style=flat)
 ![Linux](https://img.shields.io/badge/Embedded%20Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
